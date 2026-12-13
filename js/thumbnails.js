@@ -30,6 +30,7 @@ const renderThumbnails = (photos) => {
     fragment.append(createThumbnail(photo));
   });
 
+  picturesContainer.querySelectorAll('.picture').forEach((picture) => picture.remove());
   picturesContainer.append(fragment);
 };
 
